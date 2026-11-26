@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pre-book | NEON ARENA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="scanlines"></div>
+
+<header class="nav">
+  <a class="brand" href="index.html">
+    <span class="brand-mark">N</span>
+    NEON<span>ARENA</span>
+  </a>
+
+  <button class="menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="games.html">Games</a>
+    <a class="active" href="booking.html">Pre-book</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <p class="eyebrow">EARLY ACCESS / PLAYER REGISTRATION</p>
+
+  <h1>Claim your <span>spot.</span></h1>
+
+  <p class="lead">
+    Register your interest for opening day.
+    We'll reach out with the launch details.
+  </p>
+</section>
+
+<section class="booking-layout section">
+
+  <div class="booking-info">
+
+    <div class="info-chip">
+      <span class="pulse"></span>
+      OPENING SOON
+    </div>
+
+    <h2>
+      Be part of<br>
+      <span>the first squad.</span>
+    </h2>
+
+    <p class="muted">
+      Tell us who's coming and what you want to play.
+      This demo form opens WhatsApp with your details
+      so the cafe can confirm your booking.
+    </p>
+
+    <div class="info-list">
+
+      <div>
+        <span>⌖</span>
+        <div>
+          <b>Location</b>
+          <p>Silchar, Assam <small>(update exact address)</small></p>
+        </div>
+      </div>
+
+      <div>
+        <span>⌚</span>
+        <div>
+          <b>Opening date</b>
+          <p>Coming soon</p>
+        </div>
+      </div>
+
+      <div>
+        <span>🎮</span>
+        <div>
+          <b>Games</b>
+          <p>PC & console gaming</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <form class="booking-form" id="bookingForm">
+
+    <p class="eyebrow">PLAYER DETAILS</p>
+
+    <label for="name">Your name</label>
+    <input id="name" name="name"
+      placeholder="Enter your gamer name" required>
+
+    <label for="phone">WhatsApp number</label>
+    <input id="phone" name="phone"
+      type="tel"
+      placeholder="10-digit mobile number"
+      pattern="[0-9+\-\s]{10,15}" required>
+
+    <div class="form-row">
+
+      <div>
+        <label for="date">Preferred date</label>
+        <input id="date" name="date" type="date">
+      </div>
+
+      <div>
+        <label for="players">Players</label>
+        <select id="players" name="players">
+          <option>1 player</option>
+          <option>2 players</option>
+          <option>3 players</option>
+          <option>4 players</option>
+          <option>5+ players</option>
+        </select>
+      </div>
+
+    </div>
+
+    <label for="game">Game of choice</label>
+
+    <select id="game" name="game">
+      <option>VALORANT</option>
+      <option>Counter-Strike 2</option>
+      <option>GTA V</option>
+      <option>EA SPORTS FC</option>
+      <option>BGMI</option>
+      <option>Minecraft</option>
+      <option>Any game</option>
+    </select>
+
+    <label for="message">
+      Anything else? <span class="muted">(optional)</span>
+    </label>
+
+    <textarea id="message" name="message" rows="3"
+      placeholder="Tell us your preferred time or squad name..."></textarea>
+
+    <button class="btn primary submit-btn" type="submit">
+      Send pre-booking request ↗
+    </button>
+
+    <p class="form-hint">
+      No payment is taken through this demo form.
+    </p>
+
+    <p id="formStatus" class="form-status" role="status"></p>
+
+  </form>
+
+</section>
+
+</main>
+
+<footer>
+  <a class="brand" href="index.html">
+    <span class="brand-mark">N</span>
+    NEON<span>ARENA</span>
+  </a>
+
+  <p>© <span id="year"></span> Neon Arena Gaming Cafe.</p>
+
+  <p class="footer-note">
+    Demo concept • Replace sample details before publishing.
+  </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
