@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Games | NEON ARENA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="scanlines"></div>
+
+<header class="nav">
+  <a class="brand" href="index.html">
+    <span class="brand-mark">N</span>
+    NEON<span>ARENA</span>
+  </a>
+
+  <button class="menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a class="active" href="games.html">Games</a>
+    <a href="booking.html">Pre-book</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <p class="eyebrow">GAME LIBRARY / 001</p>
+
+  <h1>Choose your <span>battle.</span></h1>
+
+  <p class="lead">
+    From tactical plays to open-world adventures,
+    your next session starts here.
+  </p>
+</section>
+
+<section class="section game-section">
+
+  <div class="filter-row">
+    <span class="muted">FEATURED TITLES</span>
+
+    <span class="status-pill">
+      <i></i> LIBRARY LOADING
+    </span>
+  </div>
+
+  <div class="game-grid">
+
+    <article class="game-card game-valorant">
+      <div class="game-art">
+        <span>V</span>
+        <small>TACTICAL FPS</small>
+      </div>
+
+      <div class="game-info">
+        <div>
+          <h3>VALORANT</h3>
+          <p>Precision. Teamwork. Clutch.</p>
+        </div>
+        <span class="game-tag">5v5</span>
+      </div>
+    </article>
+
+    <article class="game-card game-cs">
+      <div class="game-art">
+        <span>CS</span>
+        <small>COMPETITIVE FPS</small>
+      </div>
+
+      <div class="game-info">
+        <div>
+          <h3>Counter-Strike 2</h3>
+          <p>Classic competitive action.</p>
+        </div>
+        <span class="game-tag">5v5</span>
+      </div>
+    </article>
+
+    <article class="game-card game-gta">
+      <div class="game-art">
+        <span>V</span>
+        <small>OPEN WORLD</small>
+      </div>
+
+      <div class="game-info">
+        <div>
+          <h3>GTA V</h3>
+          <p>Explore. Drive. Create chaos.</p>
+        </div>
+        <span class="game-tag">OPEN</span>
+      </div>
+    </article>
+
+    <article class="game-card game-fifa">
+      <div class="game-art">
+        <span>FC</span>
+        <small>SPORTS</small>
+      </div>
+
+      <div class="game-info">
+        <div>
+          <h3>EA SPORTS FC</h3>
+          <p>Bring your best team.</p>
+        </div>
+        <span class="game-tag">1v1</span>
+      </div>
+    </article>
+
+    <article class="game-card game-pubg">
+      <div class="game-art">
+        <span>BG</span>
+        <small>BATTLE ROYALE</small>
+      </div>
+
+      <div class="game-info">
+        <div>
+          <h3>BGMI</h3>
+          <p>Drop in. Gear up. Survive.</p>
+        </div>
+        <span class="game-tag">SQUAD</span>
+      </div>
+    </article>
+
+    <article class="game-card game-minecraft">
+      <div class="game-art">
+        <span>MC</span>
+        <small>SANDBOX</small>
+      </div>
+
+      <div class="game-info">
+        <div>
+          <h3>Minecraft</h3>
+          <p>Build your own world.</p>
+        </div>
+        <span class="game-tag">CO-OP</span>
+      </div>
+    </article>
+
+  </div>
+
+  <p class="small-note">
+    Game titles shown as a sample lineup.
+    Actual availability depends on cafe setup and licenses.
+  </p>
+
+</section>
+
+<section class="cta-band">
+
+  <div>
+    <p class="eyebrow">READY TO PLAY?</p>
+    <h2>Save your seat <span>before launch.</span></h2>
+  </div>
+
+  <a class="btn primary" href="booking.html">
+    Pre-book ↗
+  </a>
+
+</section>
+
+</main>
+
+<footer>
+  <a class="brand" href="index.html">
+    <span class="brand-mark">N</span>
+    NEON<span>ARENA</span>
+  </a>
+
+  <p>© <span id="year"></span> Neon Arena Gaming Cafe.</p>
+
+  <p class="footer-note">
+    Demo concept • Replace sample details before publishing.
+  </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
